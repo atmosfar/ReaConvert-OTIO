@@ -128,3 +128,11 @@ cmake --build build
 The C++ library [OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO), maintained by the Academy Software Foundation, provides the timeline model and serialization.
 
 The Reaper side of the conversion, the project model and the SDK function loading are provided by [ReaConvert](https://github.com/atmosfar/ReaConvert), which uses [WDL](https://github.com/justinfrankel/WDL) and the [REAPER SDK](https://github.com/justinfrankel/reaper-sdk).
+
+## License
+
+Copyright (C) 2026 atmosfar
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+See the [LICENSE](LICENSE) file for details.
