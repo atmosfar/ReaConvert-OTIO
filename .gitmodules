@@ -1,0 +1,6 @@
+[submodule "libs/OpenTimelineIO"]
+	path = extern/OpenTimelineIO
+	url = https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git
+[submodule "ReaConvert"]
+	path = extern/ReaConvert
+	url = https://github.com/atmosfar/ReaConvert.git

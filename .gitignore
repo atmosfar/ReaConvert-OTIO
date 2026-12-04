@@ -1,0 +1,52 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs and results
+*.log
+
+# Agent / tooling local state
+.pi/
+conductor/
+
+# Generated test output (test fixtures and sample inputs are local-only)
+test_*.otio
+*_fidelity.otio
+*_expanded.otio
+*.rpp
+
+# IDE / Editor files
+.nvimlog
+.vscode/
+.idea/
+*.swp
+*.swo
+
+final_*.rpp
+marker_*.rpp
+premiere_full_test.rpp
+
+# Local-only test suite (not wired into CMake; mirrors sesx-convert)
+tests/
+
+# Local sample input for manual CLI testing
+samples/
+
+# Local-only feature matrix (referenced by README but not shipped)
+FEATURES.md
