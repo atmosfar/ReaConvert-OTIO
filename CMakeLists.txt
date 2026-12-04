@@ -103,6 +103,10 @@ else()
         PREFIX ""
         SUFFIX "-x86_64.so"
     )
+    # Save dialog (WDL_ChooseFileForSave) -- WDL ships in ReaConvert/extern.
+    # SWELL/X11 symbols are provided by the REAPER host at runtime; only the
+    # headers are needed to compile (libx11-dev).
+    target_sources(reaper_otio_convert PRIVATE ${REACONVERT_DIR}/extern/WDL/WDL/filebrowse.cpp)
     find_library(DL_LIBRARY dl)
     target_link_libraries(reaper_otio_convert PRIVATE ${DL_LIBRARY})
 endif()

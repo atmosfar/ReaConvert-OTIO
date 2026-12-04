@@ -24,7 +24,7 @@
 #include "ReaConvert_LoadAPI.h"
 #include "reaper_utils.h"
 
-#ifdef __APPLE__
+#if defined(__APPLE__) || defined(__linux__)
 #include "filebrowse.h"
 #endif
 
@@ -56,7 +56,7 @@ void DoExport() {
     }
 
     char save_path[4096] = "";
-#ifdef __APPLE__
+#if defined(__APPLE__) || defined(__linux__)
     if (!WDL_ChooseFileForSave(g_hwnd, "Export Project to OTIO",
                                proj_dir_buf[0] ? proj_dir_buf : nullptr,
                                initial_file_str.c_str(),
