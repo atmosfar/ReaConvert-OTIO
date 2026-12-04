@@ -108,7 +108,7 @@ jobs:
           cp dist/reaper_otio_convert-x86_64.dylib pkg/os_mac_x86_64/UserPlugins/
           cp dist/reaper_otio_convert-x86_64.so    pkg/os_linux_x86_64/UserPlugins/
           {
-            echo 'NAME "ReaConvert OTIO"'
+            echo 'NAME "ReaConvert-OTIO"'
             echo 'AUTHOR "atmosfar"'
             echo "VERSION \"$VERSION\""
             echo 'URL "https://github.com/atmosfar/ReaConvert-OTIO"'
